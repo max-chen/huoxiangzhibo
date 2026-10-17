@@ -1,0 +1,8 @@
+menu "ChengGe display hardware"
+config CHENGGE_DISPLAY_XINGZHI_154
+    bool "Xingzhi cube 1.54 TFT (ST7789 240x240, verified original board pins)"
+    default n
+    help
+        Explicit hardware profile. Do not enable on other S3 N16R8 boards.
+        SPI3: MOSI10 SCLK9 CS14 DC8 RST18 BL13; power hold GPIO21.
+endmenu

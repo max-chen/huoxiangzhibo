@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "火象 · 带货直播评论采集",
+  "version": "0.1.1",
+  "description": "手动启用后，将选定直播间页面显示的新评论发送到本机火象桥接，不读取登录 Cookie。",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1:8888/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_popup": "popup.html"},
+  "content_scripts": [{"matches": ["https://live.douyin.com/*"], "js": ["content.js"], "run_at": "document_idle"}]
+}

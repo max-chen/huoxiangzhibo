@@ -1,0 +1,25 @@
+# 火象直播助手 · 仓库忽略名单（Amani 2026-10-17）
+# 本机密钥与运行数据：绝不上传
+.local/
+**/.local/
+openrouter_api_key
+live_bridge_token
+# Python 环境与缓存
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+# 本地备份文件（改名/改造时生成的）
+*.bak-*
+# 运行时产物
+tmp/
+**/tmp/
+*.log
+*.sqlite3
+# ESP32 构建产物
+build/
+**/build/
+sdkconfig
+managed_components/
+# 系统杂项
+.DS_Store

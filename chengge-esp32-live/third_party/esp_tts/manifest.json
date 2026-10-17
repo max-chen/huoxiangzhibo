@@ -1,0 +1,15 @@
+{
+  "upstream": "https://github.com/espressif/esp-sr",
+  "commit": "c8665147ccf6409c7752ea096d37c1af81666196",
+  "files": {
+    "LICENSE": "7d916fb00bc0742c47cafb0d0144b67f826d76779730b1cb8796045ea6ba1b9a",
+    "UPSTREAM-README.rst": "d87be5e26f940892c0ae95e4e71ff2fa32477c6273f9956318b94010fb25f563",
+    "esp_tts.h": "ef925074e8b8da7a7149a04f3a09cc14899a5415643a47a18dc80bbe270e3a4a",
+    "esp_tts_stretcher.h": "4b0551818004ab1941a7cd3eed80e55b4a15ab75fd6dbebb02f64179a5b139ff",
+    "esp_tts_voice.h": "40496276b98bb25413d3abe015151806f40507ecf26b894e7558547a22eb496e",
+    "esp_tts_voice_template.h": "d3e6aebae238a76c55445de63ba93a5d592575e4c6bb5bd9969ddcdb1fcf3bcd",
+    "libesp_tts_chinese.a": "7034c1075a464ae355eb4452d267e27831ecb519bf4629b85464be03796819f3",
+    "libvoice_set_xiaole.a": "3cf241ca026f7497fec3ea961e83a7e7ccdfc7fa5440811be5e71ebc964fb08e",
+    "tts-voice.dat": "e4aaadc1566b984e3ffc47f654ff52ed3fb8f5af420ffb187bd8a8741706d382"
+  }
+}

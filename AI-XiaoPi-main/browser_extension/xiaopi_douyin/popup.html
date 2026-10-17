@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>火象带货直播采集</title>
+<style>body{width:350px;font:14px system-ui;padding:14px;color:#172b42}input{box-sizing:border-box;width:100%;padding:8px;margin:5px 0 12px}button{padding:9px;margin:4px 6px 10px 0}pre{white-space:pre-wrap;font:12px system-ui}summary{cursor:pointer}.note{color:#725000;font-size:12px}</style>
+<h2>火象 · 带货直播评论采集</h2><p id="room">请在抖音直播间打开扩展</p>
+<label>本地配对令牌（桥接状态页中复制）<input id="token" type="password" autocomplete="off"></label>
+<button id="enable">启用当前直播间</button><button id="disable">停止采集</button>
+<p class="note">只采集页面显示的新评论，不保证覆盖全量弹幕。不读取登录 Cookie。保持直播页可见。</p>
+<details><summary>高级：页面结构变化时调整 CSS 选择器</summary>
+<label>评论正文<input id="messageSelector" placeholder="留空使用默认"></label>
+<label>评论行容器<input id="rowSelector" placeholder="留空使用默认"></label>
+<label>用户名<input id="usernameSelector" placeholder="留空使用默认"></label></details>
+<pre id="status"></pre><script src="popup.js"></script></html>
